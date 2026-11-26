@@ -114,8 +114,15 @@ Tác giả đã ủy quyền cho chủ repo dịch. Bản gốc do chủ repo d�
 | 喪屍 / 晶核 / 異能者 | tang thi / tinh hạch / dị năng giả |
 | 品質: 稀有 / 精良 / 史詩 / 珍稀 | Hiếm / Tinh lương / Sử thi / Trân hiếm |
 | 優良 | Ưu Lương |
+| 疲勞值 / 魚餌 / 假餌 | độ mệt mỏi / mồi câu / mồi giả |
+| 初級木屋圖紙 / 初級衛浴模塊 | bản vẽ nhà gỗ sơ cấp / mô-đun phòng tắm sơ cấp |
+| 簡易製作台 / 簡易海水過濾器 / 基礎航流指針 | bàn chế tạo đơn giản / máy lọc nước biển đơn giản / kim chỉ hải lưu cơ bản |
+| 熔爐圖紙 / 打火石 | bản vẽ lò nung / đá đánh lửa |
+| 海怪 / D級海獸肉 / 海獸皮革 | hải quái / thịt hải thú cấp D / da thuộc hải thú |
+| 骸骨誓約長矛 / 白銀級 | Trường Mâu Hài Cốt Thệ Ước / cấp Bạc |
+| 邪門門主 | môn chủ Tà Môn (môn thứ mười, đùa Ngô Tà) |
 
 ## Đã dịch
 
-118–196. Số chương đã đánh lại liền mạch 1–191 (bản gốc từng nhảy 176→179; nay khớp số trên trang nguồn). 181–190 lấy từ bản dịch người dùng gửi (giữ nguyên chữ, chỉ đổi ngoặc kép). ch.196: vào phó bản vé xe Cầu Sinh Trên Biển (60 ngày, chế độ thi đấu, cấm dị năng, chỉ có bè gỗ và cần câu); câu được rương, Vân Tịch mở ra tàn quyển bản đồ đảo tài nguyên 1/3.
+118–198. Số chương đã đánh lại liền mạch 1–191 (bản gốc từng nhảy 176→179; nay khớp số trên trang nguồn). 181–190 lấy từ bản dịch người dùng gửi (giữ nguyên chữ, chỉ đổi ngoặc kép). ch.196: vào phó bản vé xe Cầu Sinh Trên Biển (60 ngày, chế độ thi đấu, cấm dị năng, chỉ có bè gỗ và cần câu); câu được rương, Vân Tịch mở ra tàn quyển bản đồ đảo tài nguyên 1/3. ch.197–198: bè mở rộng 6x6 → 7x7, câu cá tăng độ mệt mỏi (tối đa 80); Ngô Tà câu được rương bạc (Trường Mâu Hài Cốt Thệ Ước, mô-đun phòng tắm, mảnh bản đồ thứ hai); ch.198 dừng giữa trận đánh bạch tuộc.
 Chương cũ (dịch bằng subagent) nằm trong `truyen/doan-tau-dot-0.html`. Đủ 1–117. Với người chơi khác, Vân Tịch xưng "tôi", gọi "anh/cô".
