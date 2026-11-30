@@ -121,8 +121,18 @@ Tác giả đã ủy quyền cho chủ repo dịch. Bản gốc do chủ repo d�
 | 海怪 / D級海獸肉 / 海獸皮革 | hải quái / thịt hải thú cấp D / da thuộc hải thú |
 | 骸骨誓約長矛 / 白銀級 | Trường Mâu Hài Cốt Thệ Ước / cấp Bạc |
 | 邪門門主 | môn chủ Tà Môn (môn thứ mười, đùa Ngô Tà) |
+| 黃金寶箱 / 修復錘 / 引獸燈 | rương báu vàng / búa sửa chữa / đèn dẫn thú |
+| 隨機武器重鑄石 / 詞條 | đá trùng luyện vũ khí ngẫu nhiên / dòng thuộc tính |
+| D級浮力套裝 / 合金錠 / 帆布 | bộ trang phục nổi cấp D / thỏi hợp kim / vải buồm |
+| 帶帆木筏 / 資源島地圖 | bè gỗ có buồm / bản đồ đảo tài nguyên |
+| 熔爐 / 海水過濾器 / 木炭 | lò nung / máy lọc nước biển / than củi |
+| 精鐵魚叉 / 逆流沙漏 | xiên cá tinh thiết / đồng hồ cát nghịch lưu |
+| 柿柿如意 | Thị Thị Như Ý (đồ trang trí hình quả hồng trong phòng Tiểu Ca) |
+| 蜃珠 / 海蓬菜 / 蟶子 | Thận Châu / rau hải bồng / ốc móng tay |
+| 變異獸 / 異獸皮革 / 硬甲殼 | dị thú / da thuộc dị thú / vỏ giáp cứng |
+| 漁網圖紙 / 高級魚竿 / 傳送浮標 / 蜂巢蜜 | bản vẽ lưới đánh cá / cần câu cao cấp / phao truyền tống / mật ong nguyên tổ |
 
 ## Đã dịch
 
-118–198. Số chương đã đánh lại liền mạch 1–191 (bản gốc từng nhảy 176→179; nay khớp số trên trang nguồn). 181–190 lấy từ bản dịch người dùng gửi (giữ nguyên chữ, chỉ đổi ngoặc kép). ch.196: vào phó bản vé xe Cầu Sinh Trên Biển (60 ngày, chế độ thi đấu, cấm dị năng, chỉ có bè gỗ và cần câu); câu được rương, Vân Tịch mở ra tàn quyển bản đồ đảo tài nguyên 1/3. ch.197–198: bè mở rộng 6x6 → 7x7, câu cá tăng độ mệt mỏi (tối đa 80); Ngô Tà câu được rương bạc (Trường Mâu Hài Cốt Thệ Ước, mô-đun phòng tắm, mảnh bản đồ thứ hai); ch.198 dừng giữa trận đánh bạch tuộc.
+118–202. Số chương đã đánh lại liền mạch 1–191 (bản gốc từng nhảy 176→179; nay khớp số trên trang nguồn). 181–190 lấy từ bản dịch người dùng gửi (giữ nguyên chữ, chỉ đổi ngoặc kép). ch.196: vào phó bản vé xe Cầu Sinh Trên Biển (60 ngày, chế độ thi đấu, cấm dị năng, chỉ có bè gỗ và cần câu); câu được rương, Vân Tịch mở ra tàn quyển bản đồ đảo tài nguyên 1/3. ch.197–198: bè mở rộng 6x6 → 7x7, câu cá tăng độ mệt mỏi (tối đa 80); Ngô Tà câu được rương bạc (Trường Mâu Hài Cốt Thệ Ước, mô-đun phòng tắm, mảnh bản đồ thứ hai); ch.199–202: giết bạch tuộc, rương vàng, ghép đủ bản đồ đảo tài nguyên (đảo tồn tại 8 tiếng), xây nhà gỗ, giới hạn 10 lần câu/ngày; lên đảo tài nguyên, ch.202 dừng ở rương bạc có vải buồm. Dòng lời tác giả đầu ch.200 (hỏi nhóm fan) đã bỏ.
 Chương cũ (dịch bằng subagent) nằm trong `truyen/doan-tau-dot-0.html`. Đủ 1–117. Với người chơi khác, Vân Tịch xưng "tôi", gọi "anh/cô".
