@@ -136,8 +136,11 @@ Tác giả đã ủy quyền cho chủ repo dịch. Bản gốc do chủ repo d�
 | 領主令(碎片) / 摺疊儲物箱 | (mảnh) Lệnh Lãnh Chúa / rương chứa đồ gấp gọn |
 | 二級木屋 / 初級餐廚模塊 | nhà gỗ cấp hai / mô-đun bếp ăn sơ cấp |
 | 風暴瓶 / 交易天平 | Bình Bão Tố / Cân Giao Dịch |
+| 海神烙印戰弓 / 海神烙印 / 黃金級 | Chiến Cung Hải Thần Lạc Ấn / Hải Thần Lạc Ấn / cấp Vàng |
+| 室內種植模塊 / 攀爬爪 / 海水析鹽器 | mô-đun trồng trọt trong nhà / móc leo / máy tách muối nước biển |
+| 海灘度假套裝 / 釣魚傘 | bộ đồ nghỉ dưỡng bãi biển / ô câu cá |
 
 ## Đã dịch
 
-118–204. Số chương đã đánh lại liền mạch 1–191 (bản gốc từng nhảy 176→179; nay khớp số trên trang nguồn). 181–190 lấy từ bản dịch người dùng gửi (giữ nguyên chữ, chỉ đổi ngoặc kép). ch.196: vào phó bản vé xe Cầu Sinh Trên Biển (60 ngày, chế độ thi đấu, cấm dị năng, chỉ có bè gỗ và cần câu); câu được rương, Vân Tịch mở ra tàn quyển bản đồ đảo tài nguyên 1/3. ch.197–198: bè mở rộng 6x6 → 7x7, câu cá tăng độ mệt mỏi (tối đa 80); Ngô Tà câu được rương bạc (Trường Mâu Hài Cốt Thệ Ước, mô-đun phòng tắm, mảnh bản đồ thứ hai); ch.199–202: giết bạch tuộc, rương vàng, ghép đủ bản đồ đảo tài nguyên (đảo tồn tại 8 tiếng), xây nhà gỗ, giới hạn 10 lần câu/ngày; lên đảo tài nguyên, ch.202 dừng ở rương bạc có vải buồm. ch.203–204: bè lên cấp hai (8x10, có buồm), Vân Tịch nhận thưởng người đầu tiên; mở Cân Giao Dịch; nhà gỗ lên cấp hai. Dòng lời tác giả đầu ch.200 (hỏi nhóm fan) đã bỏ.
+118–205. Số chương đã đánh lại liền mạch 1–191 (bản gốc từng nhảy 176→179; nay khớp số trên trang nguồn). 181–190 lấy từ bản dịch người dùng gửi (giữ nguyên chữ, chỉ đổi ngoặc kép). ch.196: vào phó bản vé xe Cầu Sinh Trên Biển (60 ngày, chế độ thi đấu, cấm dị năng, chỉ có bè gỗ và cần câu); câu được rương, Vân Tịch mở ra tàn quyển bản đồ đảo tài nguyên 1/3. ch.197–198: bè mở rộng 6x6 → 7x7, câu cá tăng độ mệt mỏi (tối đa 80); Ngô Tà câu được rương bạc (Trường Mâu Hài Cốt Thệ Ước, mô-đun phòng tắm, mảnh bản đồ thứ hai); ch.199–202: giết bạch tuộc, rương vàng, ghép đủ bản đồ đảo tài nguyên (đảo tồn tại 8 tiếng), xây nhà gỗ, giới hạn 10 lần câu/ngày; lên đảo tài nguyên, ch.202 dừng ở rương bạc có vải buồm. ch.203–204: bè lên cấp hai (8x10, có buồm), Vân Tịch nhận thưởng người đầu tiên; mở Cân Giao Dịch; nhà gỗ lên cấp hai. ch.205: ngày câu 48 rương, có bản thiết kế thuyền cấp ba và Chiến Cung Hải Thần Lạc Ấn. Dòng lời tác giả đầu ch.200 (hỏi nhóm fan) đã bỏ.
 Chương cũ (dịch bằng subagent) nằm trong `truyen/doan-tau-dot-0.html`. Đủ 1–117. Với người chơi khác, Vân Tịch xưng "tôi", gọi "anh/cô".
