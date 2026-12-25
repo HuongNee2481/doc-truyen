@@ -21,7 +21,7 @@ Tác giả đã ủy quyền cho chủ repo dịch. Bản gốc do chủ repo d�
 - Chương cuối một phó bản: `Tên phó bản (hoàn)` (bản cũ có lẫn "Hoàn"/"hết" — từ nay dùng "(hoàn)" chữ thường).
 - Giữa các phó bản là `Hiện thực (n)` (thế giới thật) hoặc `Tinh hệ (n)` (từ ch.388, thời ở tinh hệ/tầng nhà ở);
   số đếm của mỗi nhóm nối tiếp lần trước, VD Tinh hệ (5) → … → Tinh hệ (6).
-- Nhóm hiện tại: **Mạt nhật cuồng triều** — ch.502 là (23), nên ch.503 = "Mạt nhật cuồng triều (24)".
+- Nhóm hiện tại: **Mạt nhật cuồng triều** — ch.508 là (29), nên ch.509 = "Mạt nhật cuồng triều (30)".
 - Đã có: Hải dương cầu sinh, Hiện thực (đến 59), Cầu sinh trên quốc lộ, Cầu sinh trên mây, Đào thoát zombie,
   Cầu sinh lưu đày, Cầu sinh rừng mưa, Cầu sinh quỷ dị, Vĩnh dạ, Nữ tôn, Chuyến tàu điểm cuối,
   Cầu sinh hàng không, Tinh hệ (đến 8), Kính tự do, Thiên ngoại thứ tự, Đông giá cầu sinh.
@@ -169,6 +169,12 @@ nguyên văn (`?` = chưa biết) — gặp chữ Hán thật trong bản gốc 
 | 晶核 / 异果 / 朱果 | tinh hạch / dị quả / Chu Quả |
 | 人设评定点 / 人设认定评价 | điểm đánh giá nhân thiết / đánh giá công nhận nhân thiết |
 | 喉结罩 / 妻主 | miếng che yết hầu / thê chủ |
+| 池湖 / 打年糕 / 文展 / 剑东和 | Trì Hồ (nữ, "cô ta") / Giã Bánh Gạo (nữ, "cô ấy") / Văn Triển (nữ, dùng trường cung, "cô ấy") / Kiếm Đông Hòa (nam, "cậu ta") — bốn người chơi theo KTN |
+| 丧尸潮 / 丧尸王 | triều zombie / zombie vương ("vương") |
+| 丧尸变异体 / 丧尸化变异体 / 丧尸化变异兽 / 丧尸化变异鸟兽 | thể biến dị zombie / thể biến dị zombie hóa / thú biến dị zombie hóa / chim thú biến dị zombie hóa |
+| 腐蚀甲虫 / 诡刃 / 云之域 | bọ cánh cứng ăn mòn / lưỡi xương sống / Vân Chi Vực |
+| 基地长 / 恋爱脑 / 天命之子 | căn cứ trưởng (nữ, "bà") / não yêu đương / con cưng của số mệnh |
+| 快艇漂浮物 / 浮游生物 / 诺亚方舟 | thuyền nổi / sinh vật phù du / tàu Noah |
 | 伴生云藤 / 脊刃 / 扇子诡器 | Vân Đằng bạn sinh / lưỡi xương sống (quỷ khí) / quỷ khí cây quạt |
 | 喜 / 玎 / 承 | Hỷ (mẹ Kelles–Salman) / Đinh (bà ngoại, người đứng đầu) / Thừa (tên Hỷ đặt cho KTN) |
 | 族长 | tộc trưởng (nữ, "bà") |
@@ -185,6 +191,6 @@ nguyên văn (`?` = chưa biết) — gặp chữ Hán thật trong bản gốc 
 474–479: Tinh hệ (9)–(14) — tầng 26, đấu trường (ID Ban Chủ, trăm trận thắng liên tiếp), thư huyền thoại → bản đồ kho báu cấp thần, quầy trà sữa hệ thống.
 480–492: Mạt nhật cuồng triều (1)–(13) — KTN dùng ID Tường Thụy, dạng zombie, nhân thiết "chó liếm" ở thế giới nữ tôn; zombie bùng phát ngày 10; KTN chọn Lâm Nhu Nhu làm mục tiêu. Bản gốc chủ repo đưa mới tới 492.
 493–502: Mạt nhật cuồng triều (14)–(23) — rời căn hộ bằng nhà di động, gặp Sở Hằng Vinh–Kiều Phù Từ–Sở Á Nữ, Lâm Nhu Nhu thức tỉnh dị năng chữa trị, KTN ràng buộc Lâm Nhu Nhu, gom điểm đánh giá nhân thiết trên đường tới căn cứ 02; đêm lạnh bất thường, mưa lạ.
-Ch.503–510 trong file nguồn ngày 23/11 là bản "待补" (tác giả mới đăng một phần) → chưa dịch, chờ bản đầy đủ.
+503–508: Mạt nhật cuồng triều (24)–(29) — vào căn cứ 02, bốn người chơi nhập đội, triều zombie; KTN hóa zombie vương trước camera, đầy điểm đánh giá nhân thiết, mang Lâm Nhu Nhu đi ở biệt thự ven hồ; cực hàn rồi cực nóng.
 
 Bản gốc: chủ repo đưa file TXT cả truyện (mã GBK, chuyển bằng `iconv -f GB18030 -t UTF-8`); dòng tiêu đề chương dính vào cuối dòng trước và cuối mỗi chương thường mất 1–2 chữ — tự bù cho tròn câu. Bản tới ch.474 (473 = Đông giá cầu sinh hoàn, 474 = Tinh hệ (9)).
