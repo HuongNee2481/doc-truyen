@@ -21,10 +21,10 @@ Tác giả đã ủy quyền cho chủ repo dịch. Bản gốc do chủ repo d�
 - Chương cuối một phó bản: `Tên phó bản (hoàn)` (bản cũ có lẫn "Hoàn"/"hết" — từ nay dùng "(hoàn)" chữ thường).
 - Giữa các phó bản là `Hiện thực (n)` (thế giới thật) hoặc `Tinh hệ (n)` (từ ch.388, thời ở tinh hệ/tầng nhà ở);
   số đếm của mỗi nhóm nối tiếp lần trước, VD Tinh hệ (5) → … → Tinh hệ (6).
-- Nhóm hiện tại: **Mạt nhật cuồng triều** — ch.508 là (29), nên ch.509 = "Mạt nhật cuồng triều (30)".
+- Nhóm hiện tại: **Mạt nhật cuồng triều** — đã hết ở ch.516. Ch.517–518 = Tinh hệ (15)–(16). Từ ch.519 là 绝命公寓 → "Chung cư tuyệt mệnh (1)".
 - Đã có: Hải dương cầu sinh, Hiện thực (đến 59), Cầu sinh trên quốc lộ, Cầu sinh trên mây, Đào thoát zombie,
   Cầu sinh lưu đày, Cầu sinh rừng mưa, Cầu sinh quỷ dị, Vĩnh dạ, Nữ tôn, Chuyến tàu điểm cuối,
-  Cầu sinh hàng không, Tinh hệ (đến 8), Kính tự do, Thiên ngoại thứ tự, Đông giá cầu sinh.
+  Cầu sinh hàng không, Tinh hệ (đến 16), Mạt nhật cuồng triều, Kính tự do, Thiên ngoại thứ tự, Đông giá cầu sinh.
 
 ## Định dạng dòng
 
@@ -172,7 +172,12 @@ nguyên văn (`?` = chưa biết) — gặp chữ Hán thật trong bản gốc 
 | 池湖 / 打年糕 / 文展 / 剑东和 | Trì Hồ (nữ, "cô ta") / Giã Bánh Gạo (nữ, "cô ấy") / Văn Triển (nữ, dùng trường cung, "cô ấy") / Kiếm Đông Hòa (nam, "cậu ta") — bốn người chơi theo KTN |
 | 丧尸潮 / 丧尸王 | triều zombie / zombie vương ("vương") |
 | 丧尸变异体 / 丧尸化变异体 / 丧尸化变异兽 / 丧尸化变异鸟兽 | thể biến dị zombie / thể biến dị zombie hóa / thú biến dị zombie hóa / chim thú biến dị zombie hóa |
-| 腐蚀甲虫 / 诡刃 / 云之域 | bọ cánh cứng ăn mòn / lưỡi xương sống / Vân Chi Vực |
+| 腐蚀甲虫 / 诡刃 / 云之域 | bọ cánh cứng ăn mòn / lưỡi xương sống / Vân chi vực |
+| 领域石 / 转职券 / 谢谢惠顾 | Đá Lĩnh Vực / Phiếu Chuyển Chức / Cảm ơn đã ủng hộ |
+| 自由NPC / 领主NPC / 活契约 / 死契 | NPC tự do / NPC lãnh chúa / khế ước sống / khế ước chết |
+| 绝命公寓 / 周庭 | Chung Cư Tuyệt Mệnh (phó bản A, 90 ngày) / Chu Đình (NPC lãnh chúa, nam, "anh ta") |
+| 诸神黄昏 / 光明神 | Hoàng Hôn Chư Thần (phó bản S?) / Thần Quang Minh |
+| 预知 / 老己 | tiên tri / bạn Mình |
 | 基地长 / 恋爱脑 / 天命之子 | căn cứ trưởng (nữ, "bà") / não yêu đương / con cưng của số mệnh |
 | 快艇漂浮物 / 浮游生物 / 诺亚方舟 | thuyền nổi / sinh vật phù du / tàu Noah |
 | 伴生云藤 / 脊刃 / 扇子诡器 | Vân Đằng bạn sinh / lưỡi xương sống (quỷ khí) / quỷ khí cây quạt |
@@ -191,6 +196,8 @@ nguyên văn (`?` = chưa biết) — gặp chữ Hán thật trong bản gốc 
 474–479: Tinh hệ (9)–(14) — tầng 26, đấu trường (ID Ban Chủ, trăm trận thắng liên tiếp), thư huyền thoại → bản đồ kho báu cấp thần, quầy trà sữa hệ thống.
 480–492: Mạt nhật cuồng triều (1)–(13) — KTN dùng ID Tường Thụy, dạng zombie, nhân thiết "chó liếm" ở thế giới nữ tôn; zombie bùng phát ngày 10; KTN chọn Lâm Nhu Nhu làm mục tiêu. Bản gốc chủ repo đưa mới tới 492.
 493–502: Mạt nhật cuồng triều (14)–(23) — rời căn hộ bằng nhà di động, gặp Sở Hằng Vinh–Kiều Phù Từ–Sở Á Nữ, Lâm Nhu Nhu thức tỉnh dị năng chữa trị, KTN ràng buộc Lâm Nhu Nhu, gom điểm đánh giá nhân thiết trên đường tới căn cứ 02; đêm lạnh bất thường, mưa lạ.
-503–508: Mạt nhật cuồng triều (24)–(29) — vào căn cứ 02, bốn người chơi nhập đội, triều zombie; KTN hóa zombie vương trước camera, đầy điểm đánh giá nhân thiết, mang Lâm Nhu Nhu đi ở biệt thự ven hồ; cực hàn rồi cực nóng.
+503–516: Mạt nhật cuồng triều (24)–(35), 516 = (hoàn) — vào căn cứ 02, bốn người chơi nhập đội, triều zombie; KTN hóa zombie vương trước camera, đầy điểm đánh giá nhân thiết, mang Lâm Nhu Nhu đi ở biệt thự ven hồ; cực hàn, cực nóng, mưa lớn nhấn chìm đất liền, sống trên thuyền nổi; Phương Khả Khả thành zombie vương mới rồi dung hợp với Đường Đường; KTN thông quan, để Lâm Nhu Nhu lại làm "bạch nguyệt quang".
+517–518: Tinh hệ (15)–(16) — KTN dùng Phiếu Chuyển Chức cho nick Ban Chủ thành NPC tự do (nick người chơi vẫn còn), Thạch và Cá Con mỗi đứa ăn một Đá Lĩnh Vực rồi ngủ; ứng tuyển NPC phó bản Chung Cư Tuyệt Mệnh của Chu Đình.
+Ch.519–541 (绝命公寓 1–23) trong file nguồn ngày 24/12 là bản "待补" → chưa dịch, chờ bản đầy đủ.
 
 Bản gốc: chủ repo đưa file TXT cả truyện (mã GBK, chuyển bằng `iconv -f GB18030 -t UTF-8`); dòng tiêu đề chương dính vào cuối dòng trước và cuối mỗi chương thường mất 1–2 chữ — tự bù cho tròn câu. Bản tới ch.474 (473 = Đông giá cầu sinh hoàn, 474 = Tinh hệ (9)).
